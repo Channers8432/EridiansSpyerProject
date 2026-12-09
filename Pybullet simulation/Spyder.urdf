@@ -1,0 +1,1478 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="Spyder">
+    <link name="Coxa-connector">
+        <inertial>
+            <origin xyz="-0.02104784135578324 -0.010487305040184509 -0.017620246624133886" rpy="1.925929944387236e-34 -0.0 -7.523163845262641e-36" />
+            <mass value="0.5869657644728136" />
+            <inertia ixx="0.00017112251072054496" iyy="0.0001600969006373964" izz="0.00021390414911495736" ixy="6.946001411836627e-06" iyz="5.887417728611677e-07" ixz="-8.557500268402401e-07" />
+        </inertial>
+        <visual name="Coxa-connector_visual">
+            <origin xyz="0.26418297202582003 0.11457813622184944 -0.12807715464354835" rpy="0.013267537260203 -0.015691140149326262 -1.1275581471740148" />
+            <geometry>
+                <mesh filename="meshes/Coxa-connector.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Coxa-connector_collision">
+            <origin xyz="0.26418297202582003 0.11457813622184944 -0.12807715464354835" rpy="0.013267537260203 -0.015691140149326262 -1.1275581471740148" />
+            <geometry>
+                <mesh filename="meshes/Coxa-connector.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Femur-servo">
+        <inertial>
+            <origin xyz="-0.005461761412735058 -0.002851829822755647 0.02603170552517014" rpy="-5.727008477206185e-35 -0.0 0.0" />
+            <mass value="0.24706045427039564" />
+            <inertia ixx="6.499660287025144e-05" iyy="4.206901049061407e-05" izz="3.9186392005272075e-05" ixy="1.5692171596859438e-07" iyz="2.0738712023862793e-06" ixz="4.6337961810694643e-07" />
+        </inertial>
+        <visual name="Femur-servo_visual">
+            <origin xyz="-0.005449445415182268 -0.015067154698874461 0.030960208047887294" rpy="-3.0988240655086865 -1.1199922082265832 -1.600771262876615" />
+            <geometry>
+                <mesh filename="meshes/Femur-servo.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Femur-servo_collision">
+            <origin xyz="-0.005449445415182268 -0.015067154698874461 0.030960208047887294" rpy="-3.0988240655086865 -1.1199922082265832 -1.600771262876615" />
+            <geometry>
+                <mesh filename="meshes/Femur-servo.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Coxa-mid-black-piece">
+        <inertial>
+            <origin xyz="-0.0250871066612925 0.0029947090279248555 -0.0031990844157795805" rpy="0.0 -0.0 6.162975822039155e-33" />
+            <mass value="0.10337427135407576" />
+            <inertia ixx="3.0758998716955144e-05" iyy="2.8987155159178317e-05" izz="5.8818154351811245e-05" ixy="-1.0975905933505153e-06" iyz="2.809646501046585e-07" ixz="5.339596785905624e-07" />
+        </inertial>
+        <visual name="Coxa-mid-black-piece_visual">
+            <origin xyz="-0.0855052355882506 0.036640515271599484 0.0012807530522576372" rpy="-1.5577365204301572 0.015785356800829386 1.1203745454241967" />
+            <geometry>
+                <mesh filename="meshes/Coxa-mid-black-piece.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Coxa-mid-black-piece_collision">
+            <origin xyz="-0.0855052355882506 0.036640515271599484 0.0012807530522576372" rpy="-1.5577365204301572 0.015785356800829386 1.1203745454241967" />
+            <geometry>
+                <mesh filename="meshes/Coxa-mid-black-piece.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Femur-joiner">
+        <inertial>
+            <origin xyz="-0.0060795875213518966 -0.009945567454620559 0.014751493006699904" rpy="3.6205226005326455e-36 -0.0 0.0" />
+            <mass value="0.07337209952235323" />
+            <inertia ixx="2.8495241569559404e-05" iyy="2.923828313104379e-05" izz="1.1790145315257461e-05" ixy="5.409492388197541e-07" iyz="1.1083176317155594e-05" ixz="-8.763575607088199e-07" />
+        </inertial>
+        <visual name="Femur-joiner_visual">
+            <origin xyz="-0.02232045016194796 0.031292006808441214 -0.004429670700532711" rpy="-3.1209683593238373 -0.44344805444728236 1.5534209156455232" />
+            <geometry>
+                <mesh filename="meshes/Femur-joiner.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Femur-joiner_collision">
+            <origin xyz="-0.02232045016194796 0.031292006808441214 -0.004429670700532711" rpy="-3.1209683593238373 -0.44344805444728236 1.5534209156455232" />
+            <geometry>
+                <mesh filename="meshes/Femur-joiner.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Tibia-servo">
+        <inertial>
+            <origin xyz="-0.004818460700942424 0.01836163226574179 -0.018201692837319285" rpy="0.0 -0.0 0.0" />
+            <mass value="0.24706045427039564" />
+            <inertia ixx="6.49965885386461e-05" iyy="4.209772388850952e-05" izz="3.915769293899585e-05" ixy="1.570556064645071e-07" iyz="2.053538197405169e-06" ixz="4.640876534664508e-07" />
+        </inertial>
+        <visual name="Tibia-servo_visual">
+            <origin xyz="-0.004808023266247048 0.006180936576457228 -0.013188211590286016" rpy="-3.0981985450351845 -1.1269537273964174 -1.6014650417637646" />
+            <geometry>
+                <mesh filename="meshes/Tibia-servo.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Tibia-servo_collision">
+            <origin xyz="-0.004808023266247048 0.006180936576457228 -0.013188211590286016" rpy="-3.0981985450351845 -1.1269537273964174 -1.6014650417637646" />
+            <geometry>
+                <mesh filename="meshes/Tibia-servo.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Femur-base">
+        <inertial>
+            <origin xyz="0.000657049001076544 0.008869360409710012 0.005316290963367081" rpy="0.0 -0.0 -6.162975822039155e-33" />
+            <mass value="0.13881344892235772" />
+            <inertia ixx="3.606925060088695e-05" iyy="4.941698299307239e-05" izz="6.497340629331436e-05" ixy="1.4778258662535837e-06" iyz="-4.4950852960135e-06" ixz="7.320291575997616e-06" />
+        </inertial>
+        <visual name="Femur-base_visual">
+            <origin xyz="-0.05233814162493168 -0.02536612441131652 -0.0032594346401981513" rpy="1.583856133159639 -0.015785356800823783 -1.120374545424181" />
+            <geometry>
+                <mesh filename="meshes/Femur-base.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Femur-base_collision">
+            <origin xyz="-0.05233814162493168 -0.02536612441131652 -0.0032594346401981513" rpy="1.583856133159639 -0.015785356800823783 -1.120374545424181" />
+            <geometry>
+                <mesh filename="meshes/Femur-base.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Tibia">
+        <inertial>
+            <origin xyz="-0.058781872133928346 0.002661019659752597 -0.00518737494148283" rpy="0.0 -0.0 1.6499971541981023e-51" />
+            <mass value="0.7316976757490832" />
+            <inertia ixx="0.0003845289291324885" iyy="0.0007579877608386303" izz="0.0009528562475099038" ixy="-0.00020148655202695276" iyz="-7.00623588852645e-05" ixz="-0.00015895480293540154" />
+        </inertial>
+        <visual name="Tibia_visual">
+            <origin xyz="0.016408421535740344 -0.1351345845799031 -0.1760384617890999" rpy="1.5840748411370673 -0.015601834135444042 -1.134311021329963" />
+            <geometry>
+                <mesh filename="meshes/Tibia.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Tibia_collision">
+            <origin xyz="0.016408421535740344 -0.1351345845799031 -0.1760384617890999" rpy="1.5840748411370673 -0.015601834135444042 -1.134311021329963" />
+            <geometry>
+                <mesh filename="meshes/Tibia.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Coxa-main-red">
+        <inertial>
+            <origin xyz="-0.0287722879896166 -0.013557367204954502 0.015839659066374027" rpy="0.0 -0.0 0.0" />
+            <mass value="0.6417994241031146" />
+            <inertia ixx="0.0002866413747693586" iyy="0.00030598695194861125" izz="0.00048157738879792134" ixy="-1.1994460439437861e-05" iyz="2.75273820185551e-06" ixz="-5.21938191347383e-07" />
+        </inertial>
+        <visual name="Coxa-main-red_visual">
+            <origin xyz="-0.09177747824333367 -0.04468181462244175 -0.0012975162908188764" rpy="1.5838561331596317 -0.015785356800835097 -1.1203745454241845" />
+            <geometry>
+                <mesh filename="meshes/Coxa-main-red.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Coxa-main-red_collision">
+            <origin xyz="-0.09177747824333367 -0.04468181462244175 -0.0012975162908188764" rpy="1.5838561331596317 -0.015785356800835097 -1.1203745454241845" />
+            <geometry>
+                <mesh filename="meshes/Coxa-main-red.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Coxa-servo">
+        <inertial>
+            <origin xyz="-0.02428388809197852 -0.009250679937567839 0.006350687606688297" rpy="0.0 4.2787994369931265e-36 0.0" />
+            <mass value="0.24706045427039564" />
+            <inertia ixx="4.319687878044655e-05" iyy="4.315147267482111e-05" izz="5.990365391089769e-05" ixy="2.2816439016609553e-07" iyz="2.7290222354842094e-07" ixz="1.0542608049349257e-05" />
+        </inertial>
+        <visual name="Coxa-servo_visual">
+            <origin xyz="-0.033229804316822646 -0.0005294217183190142 0.010523778619427802" rpy="1.5802653574816259 -0.4505866888595028 -3.1270865598078896" />
+            <geometry>
+                <mesh filename="meshes/Coxa-servo.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Coxa-servo_collision">
+            <origin xyz="-0.033229804316822646 -0.0005294217183190142 0.010523778619427802" rpy="1.5802653574816259 -0.4505866888595028 -3.1270865598078896" />
+            <geometry>
+                <mesh filename="meshes/Coxa-servo.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Femur-leg">
+        <inertial>
+            <origin xyz="-0.05054507267640226 0.003235556679921814 -0.006384904887248553" rpy="0.0 -0.0 -9.168855936413843e-35" />
+            <mass value="0.26972649711011765" />
+            <inertia ixx="8.550193747347556e-05" iyy="0.00023846044222718132" izz="0.0002718293013931061" ixy="1.7861426949025705e-05" iyz="-4.101808676382214e-06" ixz="-1.6275345880695246e-05" />
+        </inertial>
+        <visual name="Femur-leg_visual">
+            <origin xyz="-0.059643972725165785 -0.00038333731146899196 -0.017132581080028686" rpy="1.5839658069751599 -0.015693976425062955 -1.1273427934127747" />
+            <geometry>
+                <mesh filename="meshes/Femur-leg.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Femur-leg_collision">
+            <origin xyz="-0.059643972725165785 -0.00038333731146899196 -0.017132581080028686" rpy="1.5839658069751599 -0.015693976425062955 -1.1273427934127747" />
+            <geometry>
+                <mesh filename="meshes/Femur-leg.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="m">
+        <inertial>
+            <origin xyz="-7.164407955784213e-16 1.884777056648801e-15 0.6756910400561967" rpy="0.0 0.0 0.0" />
+            <mass value="9.49515002780727" />
+            <inertia ixx="0.09092480778893416" iyy="0.09092480779007325" izz="0.1679408416063622" ixy="4.999434382240786e-13" iyz="1.1568437180420332e-14" ixz="-4.790872559778947e-15" />
+        </inertial>
+        <visual name="m_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/m.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="m_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/m.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Femur-leg-1">
+        <inertial>
+            <origin xyz="-0.028071005550833413 -0.04227168792965706 -0.005582462511456896" rpy="0.0 -0.0 -2.068870057447226e-35" />
+            <mass value="0.26972649711011765" />
+            <inertia ixx="0.00018474001642494742" iyy="0.0001386347803846999" izz="0.0002724168842841365" ixy="-7.522326589783773e-05" iyz="-1.3587811449812524e-05" ixz="-3.228463043927074e-06" />
+        </inertial>
+        <visual name="Femur-leg-1_visual">
+            <origin xyz="-0.029468283446525873 -0.05217642022356962 -0.01613437286130832" rpy="1.5639275348710697 -0.019173473724560165 -0.07997498163342188" />
+            <geometry>
+                <mesh filename="meshes/Femur-leg-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Femur-leg-1_collision">
+            <origin xyz="-0.029468283446525873 -0.05217642022356962 -0.01613437286130832" rpy="1.5639275348710697 -0.019173473724560165 -0.07997498163342188" />
+            <geometry>
+                <mesh filename="meshes/Femur-leg-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Tibia-1">
+        <inertial>
+            <origin xyz="-0.031695526087169926 -0.049665872467526524 -0.0042416947778706774" rpy="0.0 1.5407439555097887e-33 0.0" />
+            <mass value="0.7316976757490832" />
+            <inertia ixx="0.0008391619813923616" iyy="0.00029669523701042477" izz="0.0009595157190783053" ixy="-6.112641579947635e-05" iyz="-0.00015951256654732351" ixz="-1.781368330439071e-05" />
+        </inertial>
+        <visual name="Tibia-1_visual">
+            <origin xyz="0.1255515541097966 -0.05693073887236544 -0.17468781580314904" rpy="1.5640613143370927 -0.019220869097103948 -0.08694408865179554" />
+            <geometry>
+                <mesh filename="meshes/Tibia-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Tibia-1_collision">
+            <origin xyz="0.1255515541097966 -0.05693073887236544 -0.17468781580314904" rpy="1.5640613143370927 -0.019220869097103948 -0.08694408865179554" />
+            <geometry>
+                <mesh filename="meshes/Tibia-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Coxa-servo-1">
+        <inertial>
+            <origin xyz="-0.0066296208255554314 -0.008771061863028038 0.02438708366460112" rpy="9.62964972193618e-35 -0.0 0.0" />
+            <mass value="0.24706042811521742" />
+            <inertia ixx="6.485495325940502e-05" iyy="4.314851460774509e-05" izz="3.824851102037646e-05" ixy="4.3066364228613694e-07" iyz="-1.5672528031612787e-07" ixz="1.9600015698228997e-06" />
+        </inertial>
+        <visual name="Coxa-servo-1_visual">
+            <origin xyz="-0.007506777624682801 0.00014590629712216697 0.034042278361879" rpy="1.6851814392252458 -1.4973228189688965 3.0460770177416943" />
+            <geometry>
+                <mesh filename="meshes/Coxa-servo-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Coxa-servo-1_collision">
+            <origin xyz="-0.007506777624682801 0.00014590629712216697 0.034042278361879" rpy="1.6851814392252458 -1.4973228189688965 3.0460770177416943" />
+            <geometry>
+                <mesh filename="meshes/Coxa-servo-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Femur-joiner-1">
+        <inertial>
+            <origin xyz="-0.006439990914445914 -0.01762140435807602 -0.001222516904054487" rpy="0.0 -0.0 0.0" />
+            <mass value="0.0733720995223532" />
+            <inertia ixx="2.8528210900991002e-05" iyy="6.521829454278483e-06" izz="3.447362966015402e-05" ixy="5.881760307621664e-07" iyz="2.0160329597760512e-06" ixz="8.207459497970555e-08" />
+        </inertial>
+        <visual name="Femur-joiner-1_visual">
+            <origin xyz="-0.0218748821938636 0.019934155075934684 0.02492254531364587" rpy="-2.9135111139053578 -1.488611520079184 1.3350783707297524" />
+            <geometry>
+                <mesh filename="meshes/Femur-joiner-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Femur-joiner-1_collision">
+            <origin xyz="-0.0218748821938636 0.019934155075934684 0.02492254531364587" rpy="-2.9135111139053578 -1.488611520079184 1.3350783707297524" />
+            <geometry>
+                <mesh filename="meshes/Femur-joiner-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Coxa-mid-black-piece-1">
+        <inertial>
+            <origin xyz="-0.009960610891727218 0.023152293407930742 -0.0036500574433075174" rpy="0.0 -0.0 -6.831178114935957e-54" />
+            <mass value="0.10337427135407576" />
+            <inertia ixx="2.8481669333536852e-05" iyy="3.126477350435737e-05" izz="5.8817865390057414e-05" ixy="-2.0806271414444733e-07" iyz="2.365476436880228e-07" ixz="5.712429012481679e-07" />
+        </inertial>
+        <visual name="Coxa-mid-black-piece-1_visual">
+            <origin xyz="-0.011036887634007453 0.09237519080422579 -0.0005692086970218213" rpy="-1.577798564452234 0.019125147359749697 0.07300588740704071" />
+            <geometry>
+                <mesh filename="meshes/Coxa-mid-black-piece-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Coxa-mid-black-piece-1_collision">
+            <origin xyz="-0.011036887634007453 0.09237519080422579 -0.0005692086970218213" rpy="-1.577798564452234 0.019125147359749697 0.07300588740704071" />
+            <geometry>
+                <mesh filename="meshes/Coxa-mid-black-piece-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Tibia-servo-1">
+        <inertial>
+            <origin xyz="-0.005335222004297791 0.02484235711799425 0.006786868407071207" rpy="0.0 -0.0 0.0" />
+            <mass value="0.24706042811521742" />
+            <inertia ixx="6.49972150378493e-05" iyy="3.811228500386066e-05" izz="4.314247884588951e-05" ixy="2.206674227997474e-07" iyz="2.549277137754712e-07" ixz="4.0377861360366225e-07" />
+        </inertial>
+        <visual name="Tibia-servo-1_visual">
+            <origin xyz="-0.005098539575470014 0.0144112679688752 -0.0012530862229464114" rpy="-3.1229700379932255 -0.08010478115873668 -1.5639067042996626" />
+            <geometry>
+                <mesh filename="meshes/Tibia-servo-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Tibia-servo-1_collision">
+            <origin xyz="-0.005098539575470014 0.0144112679688752 -0.0012530862229464114" rpy="-3.1229700379932255 -0.08010478115873668 -1.5639067042996626" />
+            <geometry>
+                <mesh filename="meshes/Tibia-servo-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Femur-base-1">
+        <inertial>
+            <origin xyz="-0.007361468233297792 0.005111495234780605 0.005200152513536977" rpy="0.0 -0.0 6.831178114935957e-54" />
+            <mass value="0.13881344892235772" />
+            <inertia ixx="4.476954404462191e-05" iyy="4.0863691815766476e-05" izz="6.482640402686102e-05" ixy="-6.373551614879263e-06" iyz="4.567206997905386e-06" ixz="7.646774169742241e-06" />
+        </inertial>
+        <visual name="Femur-base-1_visual">
+            <origin xyz="-0.004206757805140971 -0.058062656043470544 -0.0020920441673302295" rpy="1.5637940891375643 -0.019125147359743827 -0.07300588740702847" />
+            <geometry>
+                <mesh filename="meshes/Femur-base-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Femur-base-1_collision">
+            <origin xyz="-0.004206757805140971 -0.058062656043470544 -0.0020920441673302295" rpy="1.5637940891375643 -0.019125147359743827 -0.07300588740702847" />
+            <geometry>
+                <mesh filename="meshes/Femur-base-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Coxa-main-red-1">
+        <inertial>
+            <origin xyz="-0.015937747560989094 -0.030811109066032412 0.02910601617124975" rpy="1.0987262464193512e-18 -0.0 0.0" />
+            <mass value="0.6417994241031146" />
+            <inertia ixx="0.00048144747259217544" iyy="0.0003115108576638749" izz="0.00028124738525978554" ixy="2.8769726575816837e-06" iyz="2.664539730917587e-06" ixz="4.998975887711591e-06" />
+        </inertial>
+        <visual name="Coxa-main-red-1_visual">
+            <origin xyz="-0.0002155472213840426 -0.03584706659758027 0.09952987259360103" rpy="-0.008539462916657527 -0.0801745133406419 1.5899837034066302" />
+            <geometry>
+                <mesh filename="meshes/Coxa-main-red-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Coxa-main-red-1_collision">
+            <origin xyz="-0.0002155472213840426 -0.03584706659758027 0.09952987259360103" rpy="-0.008539462916657527 -0.0801745133406419 1.5899837034066302" />
+            <geometry>
+                <mesh filename="meshes/Coxa-main-red-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Coxa-connector-1">
+        <inertial>
+            <origin xyz="0.017199792043923596 0.01745687577522695 -0.012268560297479834" rpy="0.0 7.717607518055463e-20 0.0" />
+            <mass value="0.5869657644727673" />
+            <inertia ixx="0.00016876429258002435" iyy="0.00021390218059580667" izz="0.00016245708729759506" ixy="-8.521968781239284e-07" iyz="-7.406457721534032e-07" ixz="-8.282025135350893e-06" />
+        </inertial>
+        <visual name="Coxa-connector-1_visual">
+            <origin xyz="0.2646601995677269 0.13412393561413347 -0.1976083938096155" rpy="-1.5502907394680685 0.9595602561766365 -3.108174689445664" />
+            <geometry>
+                <mesh filename="meshes/Coxa-connector-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Coxa-connector-1_collision">
+            <origin xyz="0.2646601995677269 0.13412393561413347 -0.1976083938096155" rpy="-1.5502907394680685 0.9595602561766365 -3.108174689445664" />
+            <geometry>
+                <mesh filename="meshes/Coxa-connector-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Femur-servo-1">
+        <inertial>
+            <origin xyz="-0.004994991317704205 -0.024074020047711715 0.010540644260643361" rpy="-7.703719777548943e-34 -0.0 0.0" />
+            <mass value="0.24706042811521742" />
+            <inertia ixx="6.499720502781825e-05" iyy="3.8109034209407575e-05" izz="4.314573965040479e-05" ixy="2.2134500891890497e-07" iyz="2.1990076048278274e-07" ixz="4.040117601057662e-07" />
+        </inertial>
+        <visual name="Femur-servo-1_visual">
+            <origin xyz="-0.004757434878252411 -0.03444881515258778 0.002428202992341788" rpy="-3.1229799968493084 -0.07313800464746047 -1.5637766029486269" />
+            <geometry>
+                <mesh filename="meshes/Femur-servo-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Femur-servo-1_collision">
+            <origin xyz="-0.004757434878252411 -0.03444881515258778 0.002428202992341788" rpy="-3.1229799968493084 -0.07313800464746047 -1.5637766029486269" />
+            <geometry>
+                <mesh filename="meshes/Femur-servo-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="gamma-2">
+        <inertial>
+            <origin xyz="0.022482984458984154 -0.0455118538771967 -0.005406172087019457" rpy="0.0 -0.0 -2.5450786283025053e-37" />
+            <mass value="0.26972649711011765" />
+            <inertia ixx="0.00021564419911296318" iyy="0.00010785234013149791" izz="0.00027229514184930886" ixy="5.7552762690291775e-05" iyz="-8.555856227270009e-06" ixz="1.0401418177638516e-05" />
+        </inertial>
+        <visual name="gamma-2_visual">
+            <origin xyz="0.030186609630048624 -0.05180208946364559 -0.01601211451821719" rpy="1.5707301231854094 0.00021526813374344136 0.967188388373971" />
+            <geometry>
+                <mesh filename="meshes/gamma-2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="gamma-2_collision">
+            <origin xyz="0.030186609630048624 -0.05180208946364559 -0.01601211451821719" rpy="1.5707301231854094 0.00021526813374344136 0.967188388373971" />
+            <geometry>
+                <mesh filename="meshes/gamma-2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="gamma-3">
+        <inertial>
+            <origin xyz="-0.008019464765979985 -0.003755697874820214 0.005379887590197541" rpy="0.0 -0.0 0.0" />
+            <mass value="0.13881344892235772" />
+            <inertia ixx="4.735893290178095e-05" iyy="3.849215391293903e-05" izz="6.460855307251212e-05" ixy="5.027981264056455e-06" iyz="9.142379060148031e-06" ixz="9.61317203011093e-08" />
+        </inertial>
+        <visual name="gamma-3_visual">
+            <origin xyz="0.048143243020574 -0.032700794708578514 -0.002496237307987812" rpy="1.570731624765388 0.00021572420979229628 0.9741563725960697" />
+            <geometry>
+                <mesh filename="meshes/gamma-3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="gamma-3_collision">
+            <origin xyz="0.048143243020574 -0.032700794708578514 -0.002496237307987812" rpy="1.570731624765388 0.00021572420979229628 0.9741563725960697" />
+            <geometry>
+                <mesh filename="meshes/gamma-3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="gamma-4">
+        <inertial>
+            <origin xyz="-0.004999697901183708 0.006480287405931265 0.024993557332167383" rpy="-6.8808814967362905e-37 6.162975822039155e-33 1.6704779438076223e-52" />
+            <mass value="0.24706042811521742" />
+            <inertia ixx="6.500655962076576e-05" iyy="4.166145807610322e-05" izz="3.958396119080332e-05" ixy="4.875635679912776e-09" iyz="-2.301220754567096e-06" ixz="-1.2105159392215337e-09" />
+        </inertial>
+        <visual name="gamma-4_visual">
+            <origin xyz="-0.005000956189076291 0.008229367949637308 0.011938090066302785" rpy="3.14147340973771 0.9671883994469079 -1.5706796924069673" />
+            <geometry>
+                <mesh filename="meshes/gamma-4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="gamma-4_collision">
+            <origin xyz="-0.005000956189076291 0.008229367949637308 0.011938090066302785" rpy="3.14147340973771 0.9671883994469079 -1.5706796924069673" />
+            <geometry>
+                <mesh filename="meshes/gamma-4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="gamma-1">
+        <inertial>
+            <origin xyz="0.01765927597093792 -0.008847828873041693 0.01804104125582782" rpy="0.0 -0.0 0.0" />
+            <mass value="0.24706042811521742" />
+            <inertia ixx="4.659595405109851e-05" iyy="4.3142881488940354e-05" izz="5.65131433475502e-05" ixy="-1.2905640988172756e-07" iyz="-8.194978379921791e-08" ixz="-1.250475669351686e-05" />
+        </inertial>
+        <visual name="gamma-1_visual">
+            <origin xyz="0.025730038291607728 3.30735345343669e-06 0.023520520512564785" rpy="-1.5710559976182632 -0.5966399388193205 7.821545392328454e-05" />
+            <geometry>
+                <mesh filename="meshes/gamma-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="gamma-1_collision">
+            <origin xyz="0.025730038291607728 3.30735345343669e-06 0.023520520512564785" rpy="-1.5710559976182632 -0.5966399388193205 7.821545392328454e-05" />
+            <geometry>
+                <mesh filename="meshes/gamma-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="gamma-5">
+        <inertial>
+            <origin xyz="0.015131341672848703 0.02015769745937469 -0.0036435128788323825" rpy="0.0 -0.0 0.0" />
+            <mass value="0.10337427135407576" />
+            <inertia ixx="3.0380705984434098e-05" iyy="2.935302165157569e-05" izz="5.883058059194882e-05" ixy="1.3152107352456546e-06" iyz="2.0200228503804583e-09" ixz="2.2715874199195336e-09" />
+        </inertial>
+        <visual name="gamma-5_visual">
+            <origin xyz="0.07448729358413197 0.055740077211307054 -6.928154657686037e-06" rpy="-1.5708610288244107 -0.00021572420978653055 -0.9741563725960576" />
+            <geometry>
+                <mesh filename="meshes/gamma-5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="gamma-5_collision">
+            <origin xyz="0.07448729358413197 0.055740077211307054 -6.928154657686037e-06" rpy="-1.5708610288244107 -0.00021572420978653055 -0.9741563725960576" />
+            <geometry>
+                <mesh filename="meshes/gamma-5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="gamma-7">
+        <inertial>
+            <origin xyz="-0.006268898173034359 -0.00767476107320185 -0.015977485401045176" rpy="-6.8808814967362905e-37 -6.162975822039155e-33 -1.6704779438076223e-52" />
+            <mass value="0.0733720995223532" />
+            <inertia ixx="2.851653324196026e-05" iyy="2.5732914260653827e-05" izz="1.527422251281635e-05" ixy="4.0702112938037557e-07" iyz="-1.3112986217207311e-05" ixz="6.11884638020143e-07" />
+        </inertial>
+        <visual name="gamma-7_visual">
+            <origin xyz="-0.02250440270325818 -0.01134900777518972 0.029356039670345082" rpy="8.22092542642886e-05 -0.6035548948701452 -1.571057793562059" />
+            <geometry>
+                <mesh filename="meshes/gamma-7.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="gamma-7_collision">
+            <origin xyz="-0.02250440270325818 -0.01134900777518972 0.029356039670345082" rpy="8.22092542642886e-05 -0.6035548948701452 -1.571057793562059" />
+            <geometry>
+                <mesh filename="meshes/gamma-7.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="gamma-6">
+        <inertial>
+            <origin xyz="0.027096804829067 -0.052331479573236875 -0.00405920650929481" rpy="0.0 -0.0 -1.0597573031800668e-54" />
+            <mass value="0.7316976757490832" />
+            <inertia ixx="0.0004896017824850829" iyy="0.0006483125511771717" izz="0.0009574586038177957" ixy="0.0002654591869144935" iyz="-9.58475383009694e-05" ixz="0.0001338481437489838" />
+        </inertial>
+        <visual name="gamma-6_visual">
+            <origin xyz="0.10915275358184173 0.07813780514439814 -0.1774832236074646" rpy="1.5707286248197785 0.000214801605865564 0.9602204041532546" />
+            <geometry>
+                <mesh filename="meshes/gamma-6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="gamma-6_collision">
+            <origin xyz="0.10915275358184173 0.07813780514439814 -0.1774832236074646" rpy="1.5707286248197785 0.000214801605865564 0.9602204041532546" />
+            <geometry>
+                <mesh filename="meshes/gamma-6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="gamma-8">
+        <inertial>
+            <origin xyz="0.017167473183133136 0.01773245284148196 -0.011913479004756979" rpy="0.0 -3.2546380849883096e-22 0.0" />
+            <mass value="0.5869657644727673" />
+            <inertia ixx="0.00016876405851178395" iyy="0.00021390853474852455" izz="0.00016245096721383923" ixy="-7.607830332532037e-07" iyz="2.928336720899504e-07" ixz="-8.29920123026129e-06" />
+        </inertial>
+        <visual name="gamma-8_visual">
+            <origin xyz="0.26439120738267485 0.1385720648844366 -0.19488047996216687" rpy="-1.5857693034471534 0.9597815215918737 -3.1355200219278365" />
+            <geometry>
+                <mesh filename="meshes/gamma-8.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="gamma-8_collision">
+            <origin xyz="0.26439120738267485 0.1385720648844366 -0.19488047996216687" rpy="-1.5857693034471534 0.9597815215918737 -3.1355200219278365" />
+            <geometry>
+                <mesh filename="meshes/gamma-8.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="gamma-9">
+        <inertial>
+            <origin xyz="-0.01007098297790848 0.016264877816452524 -0.041042972737883404" rpy="0.0 -4.271000919192743e-19 0.0" />
+            <mass value="0.6417994241031146" />
+            <inertia ixx="0.00029097759447492007" iyy="0.00048156671964569097" izz="0.00030166140139555785" ixy="2.7608877847497434e-06" iyz="1.9226634857691316e-06" ixz="-1.440143585924898e-05" />
+        </inertial>
+        <visual name="gamma-9_visual">
+            <origin xyz="-0.0682763941957995 4.418661367914467e-05 -0.08080586105141699" rpy="3.141214073624129 -0.9669718493248118 -3.141211786963345" />
+            <geometry>
+                <mesh filename="meshes/gamma-9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="gamma-9_collision">
+            <origin xyz="-0.0682763941957995 4.418661367914467e-05 -0.08080586105141699" rpy="3.141214073624129 -0.9669718493248118 -3.141211786963345" />
+            <geometry>
+                <mesh filename="meshes/gamma-9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="gamma">
+        <inertial>
+            <origin xyz="-0.0049964951962602555 -0.021225462888330496 -0.015496073028639952" rpy="-2.8545395875019636e-37 -0.0 0.0" />
+            <mass value="0.24706042811521742" />
+            <inertia ixx="6.500655962167479e-05" iyy="4.1693425905202364e-05" izz="3.955199336073967e-05" ixy="4.869652590888695e-09" iyz="-2.286521807233488e-06" ixz="-1.215721126199997e-09" />
+        </inertial>
+        <visual name="gamma_visual">
+            <origin xyz="-0.004997772169572272 -0.019385455255685996 -0.02853903588770204" rpy="3.1414721893349524 0.9741563834720929 -1.5706811711979143" />
+            <geometry>
+                <mesh filename="meshes/gamma.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="gamma_collision">
+            <origin xyz="-0.004997772169572272 -0.019385455255685996 -0.02853903588770204" rpy="3.1414721893349524 0.9741563834720929 -1.5706811711979143" />
+            <geometry>
+                <mesh filename="meshes/gamma.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="delta-2">
+        <inertial>
+            <origin xyz="0.05074568300171881 -0.0033285982669914917 -0.004453800655715199" rpy="0.0 -0.0 1.8243672324761897e-35" />
+            <mass value="0.26972649711011765" />
+            <inertia ixx="8.456469140413758e-05" iyy="0.00023862254627773916" izz="0.0002726044434118725" ixy="1.7904026187599842e-05" iyz="5.343193131460147e-06" ixz="9.036608063804633e-06" />
+        </inertial>
+        <visual name="delta-2_visual">
+            <origin xyz="0.060237185686567156 0.00010820276902109072 -0.014917963058198326" rpy="1.5579002237333712 0.015694477417480684 2.0142498537046913" />
+            <geometry>
+                <mesh filename="meshes/delta-2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="delta-2_collision">
+            <origin xyz="0.060237185686567156 0.00010820276902109072 -0.014917963058198326" rpy="1.5579002237333712 0.015694477417480684 2.0142498537046913" />
+            <geometry>
+                <mesh filename="meshes/delta-2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="delta-1">
+        <inertial>
+            <origin xyz="0.024611560840320443 -0.008453422358033648 -0.006198701178856538" rpy="0.0 -0.0 0.0" />
+            <mass value="0.24706042811521742" />
+            <inertia ixx="4.32069815884395e-05" iyy="4.314362515914216e-05" izz="5.9901372139861686e-05" ixy="-4.4970713057933716e-08" iyz="4.0509741720817766e-07" ixz="1.054250596454337e-05" />
+        </inertial>
+        <visual name="delta-1_visual">
+            <origin xyz="0.03322997375091369 0.0005199783013035386 -0.01052369243563959" rpy="-1.580396199779261 0.45058408248519854 0.014202423507985309" />
+            <geometry>
+                <mesh filename="meshes/delta-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="delta-1_collision">
+            <origin xyz="0.03322997375091369 0.0005199783013035386 -0.01052369243563959" rpy="-1.580396199779261 0.45058408248519854 0.014202423507985309" />
+            <geometry>
+                <mesh filename="meshes/delta-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="delta-3">
+        <inertial>
+            <origin xyz="-0.0008561289249632687 -0.00877702713309688 0.005439774484198452" rpy="0.0 -0.0 0.0" />
+            <mass value="0.13881344892235772" />
+            <inertia ixx="3.665101689960537e-05" iyy="4.957668758006489e-05" izz="6.423193540759653e-05" ixy="1.170745378116862e-06" iyz="4.803651307540291e-06" ixz="-8.38890617111017e-06" />
+        </inertial>
+        <visual name="delta-3_visual">
+            <origin xyz="0.052430960529712856 0.025323072148515563 -0.0017554354834685881" rpy="1.5580098947923293 0.015783953068150388 2.0212181263676645" />
+            <geometry>
+                <mesh filename="meshes/delta-3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="delta-3_collision">
+            <origin xyz="0.052430960529712856 0.025323072148515563 -0.0017554354834685881" rpy="1.5580098947923293 0.015783953068150388 2.0212181263676645" />
+            <geometry>
+                <mesh filename="meshes/delta-3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="delta-9">
+        <inertial>
+            <origin xyz="-0.005172823649148271 -0.01844740910713213 0.018016763931457104" rpy="0.0 -7.703719777548943e-34 0.0" />
+            <mass value="0.24706042811521742" />
+            <inertia ixx="6.499676374463473e-05" iyy="4.209777861854948e-05" izz="3.9157436524300815e-05" ixy="1.60249209638086e-07" iyz="2.053539954100653e-06" ixz="4.575157565821267e-07" />
+        </inertial>
+        <visual name="delta-9_visual">
+            <origin xyz="-0.00518592979354203 -0.006266733964669555 0.013003233123285192" rpy="-0.04282018896767804 1.126965508201986 1.5407636584950504" />
+            <geometry>
+                <mesh filename="meshes/delta-9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="delta-9_collision">
+            <origin xyz="-0.00518592979354203 -0.006266733964669555 0.013003233123285192" rpy="-0.04282018896767804 1.126965508201986 1.5407636584950504" />
+            <geometry>
+                <mesh filename="meshes/delta-9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="delta-4">
+        <inertial>
+            <origin xyz="0.024952506429680447 -0.003057130563345254 -0.004073297704121757" rpy="0.0 -0.0 0.0" />
+            <mass value="0.10337427135407576" />
+            <inertia ixx="3.075863090537534e-05" iyy="2.8987002111711263e-05" izz="5.881867521087547e-05" ixy="-1.0978408803612542e-06" iyz="2.720526983759909e-07" ixz="5.240282983012128e-07" />
+        </inertial>
+        <visual name="delta-4_visual">
+            <origin xyz="0.0855057075501826 -0.036640289000597195 -0.0012553502241556913" rpy="-1.5835827587974693 -0.015783953068144157 -2.021218126367649" />
+            <geometry>
+                <mesh filename="meshes/delta-4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="delta-4_collision">
+            <origin xyz="0.0855057075501826 -0.036640289000597195 -0.0012553502241556913" rpy="-1.5835827587974693 -0.015783953068144157 -2.021218126367649" />
+            <geometry>
+                <mesh filename="meshes/delta-4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="delta-7">
+        <inertial>
+            <origin xyz="0.058932711305797914 -0.00273097844457908 -0.002962356310247074" rpy="0.0 -0.0 -1.010504571598959e-51" />
+            <mass value="0.7316976757490832" />
+            <inertia ixx="0.0003734223198307296" iyy="0.0007603233129650222" izz="0.0009616273046841872" ixy="-0.0002014286656249059" iyz="6.600843446713524e-05" ixz="0.00014100226210922437" />
+        </inertial>
+        <visual name="delta-7_visual">
+            <origin xyz="-0.009840501449632253 0.13208832067859988 -0.1788182759664994" rpy="1.5577911790528542 0.015604239823197395 2.007281600697198" />
+            <geometry>
+                <mesh filename="meshes/delta-7.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="delta-7_collision">
+            <origin xyz="-0.009840501449632253 0.13208832067859988 -0.1788182759664994" rpy="1.5577911790528542 0.015604239823197395 2.007281600697198" />
+            <geometry>
+                <mesh filename="meshes/delta-7.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="delta-8">
+        <inertial>
+            <origin xyz="-0.006449676754520937 0.010053119749916847 -0.01451958929833161" rpy="0.0 7.703719777548943e-34 0.0" />
+            <mass value="0.0733720995223532" />
+            <inertia ixx="2.8532912792970946e-05" iyy="2.9249596775166045e-05" izz="1.1741160447290011e-05" ixy="-1.1817046539908132e-07" iyz="1.1084012913989938e-05" ixz="4.465900017864408e-07" />
+        </inertial>
+        <visual name="delta-8_visual">
+            <origin xyz="-0.022674997379823553 -0.03090574867500422 0.005262479843507127" rpy="-0.020351148076751466 0.44344804453808 -1.5881722764683597" />
+            <geometry>
+                <mesh filename="meshes/delta-8.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="delta-8_collision">
+            <origin xyz="-0.022674997379823553 -0.03090574867500422 0.005262479843507127" rpy="-0.020351148076751466 0.44344804453808 -1.5881722764683597" />
+            <geometry>
+                <mesh filename="meshes/delta-8.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="delta-5">
+        <inertial>
+            <origin xyz="0.01746149605599513 0.017579771393860497 -0.011710707685376215" rpy="0.0 -7.978018377386685e-20 -5.169878828456422e-26" />
+            <mass value="0.5869657644727673" />
+            <inertia ixx="0.00016874986620820496" iyy="0.00021390427587391193" izz="0.00016246941839100386" ixy="9.351385753531878e-08" iyz="1.032088647305595e-06" ixz="-8.293117642464538e-06" />
+        </inertial>
+        <visual name="delta-5_visual">
+            <origin xyz="0.2666621419605103 0.1363817930585951 -0.19332521084729576" rpy="-1.606087522924195 0.9594767821865244 3.1142514359336824" />
+            <geometry>
+                <mesh filename="meshes/delta-5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="delta-5_collision">
+            <origin xyz="0.2666621419605103 0.1363817930585951 -0.19332521084729576" rpy="-1.606087522924195 0.9594767821865244 3.1142514359336824" />
+            <geometry>
+                <mesh filename="meshes/delta-5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="delta-6">
+        <inertial>
+            <origin xyz="-0.017100400725625492 0.04027623686265071 0.011657501322063979" rpy="-6.3599715064612185e-19 5.293955920339377e-23 0.0" />
+            <mass value="0.6417994241031146" />
+            <inertia ixx="0.0004814070025015991" iyy="0.00028669084441793443" izz="0.00030610786859649726" ixy="6.48497413614461e-06" iyz="1.1853105552623252e-05" ixz="-1.3505873908950838e-07" />
+        </inertial>
+        <visual name="delta-6_visual">
+            <origin xyz="-0.0017746695902672372 0.10410221328106552 -0.018730567135420415" rpy="-3.1211444154961434 1.1272955331536547 -1.5340046735972193" />
+            <geometry>
+                <mesh filename="meshes/delta-6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="delta-6_collision">
+            <origin xyz="-0.0017746695902672372 0.10410221328106552 -0.018730567135420415" rpy="-3.1211444154961434 1.1272955331536547 -1.5340046735972193" />
+            <geometry>
+                <mesh filename="meshes/delta-6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="delta">
+        <inertial>
+            <origin xyz="-0.004542935317731108 0.0027659432194478482 -0.026216877268646188" rpy="-1.8518551126820127e-52 -0.0 0.0" />
+            <mass value="0.24706042811521742" />
+            <inertia ixx="6.499677776691806e-05" iyy="4.206906537147087e-05" izz="3.9186135749214035e-05" ixy="1.6012340059434725e-07" iyz="2.0738732388753123e-06" ixz="4.5681232717017934e-07" />
+        </inertial>
+        <visual name="delta_visual">
+            <origin xyz="-0.004557903138933312 0.014981247694811373 -0.03114542902349439" rpy="-0.04220291811118532 1.1200038191786543 1.5414482837040406" />
+            <geometry>
+                <mesh filename="meshes/delta.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="delta_collision">
+            <origin xyz="-0.004557903138933312 0.014981247694811373 -0.03114542902349439" rpy="-0.04220291811118532 1.1200038191786543 1.5414482837040406" />
+            <geometry>
+                <mesh filename="meshes/delta.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="epsilon-3">
+        <inertial>
+            <origin xyz="0.0285746816875864 0.04197539061368445 -0.00525307249366179" rpy="0.0 -7.703719777548943e-34 -3.0778535723078987e-53" />
+            <mass value="0.26972649711011765" />
+            <inertia ixx="0.00018348371911469652" iyy="0.00014017733649146486" izz="0.0002721306254875322" ixy="-7.599923130939197e-05" iyz="1.3041875776137465e-05" ixz="1.347582087498494e-06" />
+        </inertial>
+        <visual name="epsilon-3_visual">
+            <origin xyz="0.03043594476160962 0.051686759187218455 -0.015912525554744122" rpy="1.577896112052167 0.01922601306263396 3.0544332096772275" />
+            <geometry>
+                <mesh filename="meshes/epsilon-3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="epsilon-3_collision">
+            <origin xyz="0.03043594476160962 0.051686759187218455 -0.015912525554744122" rpy="1.577896112052167 0.01922601306263396 3.0544332096772275" />
+            <geometry>
+                <mesh filename="meshes/epsilon-3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="epsilon-4">
+        <inertial>
+            <origin xyz="0.007132544929895008 -0.008931731246688415 -0.02418603483787237" rpy="0.0 -1.579864407505045e-34 0.0" />
+            <mass value="0.24706042811521742" />
+            <inertia ixx="6.482627751752679e-05" iyy="4.315288057085698e-05" izz="3.827282079921224e-05" ixy="4.0848654976091156e-07" iyz="1.4918312563059286e-07" ixz="2.1455473307660494e-06" />
+        </inertial>
+        <visual name="epsilon-4_visual">
+            <origin xyz="0.007751317227998644 -0.00015363963566791483 -0.03398739894565622" rpy="-1.6795707941759168 1.4901430508339033 -0.08988852782895972" />
+            <geometry>
+                <mesh filename="meshes/epsilon-4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="epsilon-4_collision">
+            <origin xyz="0.007751317227998644 -0.00015363963566791483 -0.03398739894565622" rpy="-1.6795707941759168 1.4901430508339033 -0.08988852782895972" />
+            <geometry>
+                <mesh filename="meshes/epsilon-4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="epsilon-2">
+        <inertial>
+            <origin xyz="0.0071253396711573914 -0.00507142686368212 0.005556115199631577" rpy="0.0 -0.0 3.0092655381050554e-36" />
+            <mass value="0.13881344892235772" />
+            <inertia ixx="4.526969739790389e-05" iyy="4.08027239878206e-05" izz="6.438721850150764e-05" ixy="-6.374975139630468e-06" iyz="-4.339088106486423e-06" ixz="-8.296618323004429e-06" />
+        </inertial>
+        <visual name="epsilon-2_visual">
+            <origin xyz="0.0047166559090377905 0.05798766485110491 -0.002920376685900763" rpy="1.5780299181742312 0.019176075917883898 3.0614022994578405" />
+            <geometry>
+                <mesh filename="meshes/epsilon-2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="epsilon-2_collision">
+            <origin xyz="0.0047166559090377905 0.05798766485110491 -0.002920376685900763" rpy="1.5780299181742312 0.019176075917883898 3.0614022994578405" />
+            <geometry>
+                <mesh filename="meshes/epsilon-2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="epsilon-1">
+        <inertial>
+            <origin xyz="0.009991974730443207 -0.023142908779875456 -0.0036237454869567642" rpy="0.0 -0.0 -3.0092655381050554e-36" />
+            <mass value="0.10337427135407576" />
+            <inertia ixx="2.8484393692934664e-05" iyy="3.126169250028747e-05" izz="5.8818222034726086e-05" ixy="-2.2807579787634274e-07" iyz="2.4368007379288464e-07" ixz="5.584906237164782e-07" />
+        </inertial>
+        <visual name="epsilon-1_visual">
+            <origin xyz="0.011700687150673126 -0.09229332500244951 0.0005904878562694194" rpy="-1.5635627354155677 -0.019176075917878125 -3.0614022994578263" />
+            <geometry>
+                <mesh filename="meshes/epsilon-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="epsilon-1_collision">
+            <origin xyz="0.011700687150673126 -0.09229332500244951 0.0005904878562694194" rpy="-1.5635627354155677 -0.019176075917878125 -3.0614022994578263" />
+            <geometry>
+                <mesh filename="meshes/epsilon-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="epsilon-5">
+        <inertial>
+            <origin xyz="-0.01778039603676916 -0.01715152287745525 -0.011864894018132297" rpy="0.0 -7.717607704260754e-20 0.0" />
+            <mass value="0.5869657644727673" />
+            <inertia ixx="0.0001687644296527" iyy="0.00021390210812225076" izz="0.00016245702269671294" ixy="8.562815356860365e-07" iyz="-7.378761192373468e-07" ixz="8.282023943642077e-06" />
+        </inertial>
+        <visual name="epsilon-5_visual">
+            <origin xyz="-0.269086963446871 -0.1297434019166652 -0.19453067620127415" rpy="-1.590934276556124 0.9595602561708958 -0.03341796329352207" />
+            <geometry>
+                <mesh filename="meshes/epsilon-5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="epsilon-5_collision">
+            <origin xyz="-0.269086963446871 -0.1297434019166652 -0.19453067620127415" rpy="-1.590934276556124 0.9595602561708958 -0.03341796329352207" />
+            <geometry>
+                <mesh filename="meshes/epsilon-5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="epsilon-8">
+        <inertial>
+            <origin xyz="-0.030509062414143084 -0.02924497011298101 0.0003863104263121642" rpy="0.0 1.0587911840678754e-22 0.0" />
+            <mass value="0.6417994241031146" />
+            <inertia ixx="0.00031152934718978837" iyy="0.00028113284100979064" izz="0.00048154352731636805" ixy="-2.545988337642404e-06" iyz="1.6364268224107957e-06" ixz="3.3772012706435195e-06" />
+        </inertial>
+        <visual name="epsilon-8_visual">
+            <origin xyz="-0.03614633838643783 -0.09938864542644155 -0.016351489259014543" rpy="1.5780307727227605 0.019176710208055114 -0.0801903377460499" />
+            <geometry>
+                <mesh filename="meshes/epsilon-8.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="epsilon-8_collision">
+            <origin xyz="-0.03614633838643783 -0.09938864542644155 -0.016351489259014543" rpy="1.5780307727227605 0.019176710208055114 -0.0801903377460499" />
+            <geometry>
+                <mesh filename="meshes/epsilon-8.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="epsilon-7">
+        <inertial>
+            <origin xyz="-0.005008202320162738 0.02391132983470257 -0.010898611662625495" rpy="-6.41819915548969e-36 -0.0 0.0" />
+            <mass value="0.24706042811521742" />
+            <inertia ixx="6.499707263837862e-05" iyy="3.811256202331664e-05" izz="4.314234422608809e-05" ixy="2.3049961477006326e-07" iyz="2.5618626601012234e-07" ixz="4.0306755350570793e-07" />
+        </inertial>
+        <visual name="epsilon-7_visual">
+            <origin xyz="-0.005248463725559489 0.03434411981658798 -0.0028609703722546342" rpy="-0.018594369044883166 0.08032695459559949 1.578051984314996" />
+            <geometry>
+                <mesh filename="meshes/epsilon-7.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="epsilon-7_collision">
+            <origin xyz="-0.005248463725559489 0.03434411981658798 -0.0028609703722546342" rpy="-0.018594369044883166 0.08032695459559949 1.578051984314996" />
+            <geometry>
+                <mesh filename="meshes/epsilon-7.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="epsilon-6">
+        <inertial>
+            <origin xyz="0.03220242696406585 0.049366563580794325 -0.0039043800093464397" rpy="0.0 -0.0 0.0" />
+            <mass value="0.7316976757490832" />
+            <inertia ixx="0.0008369734961252151" iyy="0.0003032564931158833" izz="0.0009551429482395069" ixy="-7.078637076120277e-05" iyz="0.00016820542406054131" ixz="1.569433512792899e-05" />
+        </inertial>
+        <visual name="epsilon-6_visual">
+            <origin xyz="-0.11856684925216783 0.05476863168381115 -0.1801733384120064" rpy="1.5777619609737192 0.01927501666638184 3.0474641066382238" />
+            <geometry>
+                <mesh filename="meshes/epsilon-6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="epsilon-6_collision">
+            <origin xyz="-0.11856684925216783 0.05476863168381115 -0.1801733384120064" rpy="1.5777619609737192 0.01927501666638184 3.0474641066382238" />
+            <geometry>
+                <mesh filename="meshes/epsilon-6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="epsilon-9">
+        <inertial>
+            <origin xyz="-0.0060898600790313395 0.01773788006899153 0.001327950145396688" rpy="0.0 -0.0 0.0" />
+            <mass value="0.0733720995223532" />
+            <inertia ixx="2.850655026038345e-05" iyy="6.57768274832729e-06" izz="3.443943700670582e-05" ixy="-8.850621263933877e-07" iyz="2.2430642335653783e-06" ixz="1.801211677305952e-07" />
+        </inertial>
+        <visual name="epsilon-9_visual">
+            <origin xyz="-0.023121134742836915 -0.019724350419385816 -0.023945299778941935" rpy="-0.20958523325569334 1.4815987032267415 -1.7883202585822437" />
+            <geometry>
+                <mesh filename="meshes/epsilon-9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="epsilon-9_collision">
+            <origin xyz="-0.023121134742836915 -0.019724350419385816 -0.023945299778941935" rpy="-0.20958523325569334 1.4815987032267415 -1.7883202585822437" />
+            <geometry>
+                <mesh filename="meshes/epsilon-9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="epsilon">
+        <inertial>
+            <origin xyz="-0.0046566232779210286 -0.024976713782254762 -0.006793263378162955" rpy="0.0 -0.0 0.0" />
+            <mass value="0.24706042811521742" />
+            <inertia ixx="6.499708296955895e-05" iyy="3.8116315756585306e-05" izz="4.313858016141703e-05" ixy="2.298184560711736e-07" iyz="2.9116271732174126e-07" ixz="4.028315061417598e-07" />
+        </inertial>
+        <visual name="epsilon_visual">
+            <origin xyz="-0.004896021409753928 -0.01448815210142996 0.0011714884863792286" rpy="-0.01860525605381165 0.08729373341784145 1.5779219323656375" />
+            <geometry>
+                <mesh filename="meshes/epsilon.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="epsilon_collision">
+            <origin xyz="-0.004896021409753928 -0.01448815210142996 0.0011714884863792286" rpy="-0.01860525605381165 0.08729373341784145 1.5779219323656375" />
+            <geometry>
+                <mesh filename="meshes/epsilon.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="zeta-4">
+        <inertial>
+            <origin xyz="-0.004474718760393089 -0.006702626705494766 -0.025034384260213188" rpy="-8.425943506694157e-35 -0.0 0.0" />
+            <mass value="0.24706045427039564" />
+            <inertia ixx="6.499519005487289e-05" iyy="4.1630275397011585e-05" izz="3.962653991446129e-05" ixy="2.4585103505780946e-07" iyz="-2.3115253984101743e-06" ixz="4.947272834038237e-07" />
+        </inertial>
+        <visual name="zeta-4_visual">
+            <origin xyz="-0.004704742425312531 -0.008358436024483922 -0.011968786866979499" rpy="-0.03259460757116006 -0.9596405948801762 1.6061620510821573" />
+            <geometry>
+                <mesh filename="meshes/zeta-4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="zeta-4_collision">
+            <origin xyz="-0.004704742425312531 -0.008358436024483922 -0.011968786866979499" rpy="-0.03259460757116006 -0.9596405948801762 1.6061620510821573" />
+            <geometry>
+                <mesh filename="meshes/zeta-4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="zeta-8">
+        <inertial>
+            <origin xyz="-0.01504903073655747 -0.020296722399809113 -0.003183572132331136" rpy="0.0 -0.0 5.133783290197839e-52" />
+            <mass value="0.10337427135407576" />
+            <inertia ixx="3.0371241807505833e-05" iyy="2.937413295816399e-05" izz="5.881893346229572e-05" ixy="1.3269451907514622e-06" iyz="2.348885425190744e-07" ixz="5.162867731771553e-07" />
+        </inertial>
+        <visual name="zeta-8_visual">
+            <origin xyz="-0.07406556590547983 -0.056268079599289963 0.0018730633542471508" rpy="-1.5504809030414655 -0.0034844114760785904 2.1746179669772587" />
+            <geometry>
+                <mesh filename="meshes/zeta-8.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="zeta-8_collision">
+            <origin xyz="-0.07406556590547983 -0.056268079599289963 0.0018730633542471508" rpy="-1.5504809030414655 -0.0034844114760785904 2.1746179669772587" />
+            <geometry>
+                <mesh filename="meshes/zeta-8.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="zeta-6">
+        <inertial>
+            <origin xyz="0.0079450489865809 0.0037460016971741085 0.005495817766408777" rpy="0.0 -0.0 -5.133783290197839e-52" />
+            <mass value="0.13881344892235772" />
+            <inertia ixx="4.744391802517789e-05" iyy="3.82605470410774e-05" izz="6.475517482100457e-05" ixy="5.127660623570346e-06" iyz="-8.813453994470366e-06" ixz="-5.282986889829093e-07" />
+        </inertial>
+        <visual name="zeta-6_visual">
+            <origin xyz="-0.04784835334531778 0.03302006828898044 -0.003681709212832871" rpy="1.591111750548333 0.0034844114760839875 -2.1746179669772454" />
+            <geometry>
+                <mesh filename="meshes/zeta-6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="zeta-6_collision">
+            <origin xyz="-0.04784835334531778 0.03302006828898044 -0.003681709212832871" rpy="1.591111750548333 0.0034844114760839875 -2.1746179669772454" />
+            <geometry>
+                <mesh filename="meshes/zeta-6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="zeta-5">
+        <inertial>
+            <origin xyz="-0.022045486951152212 0.045621342187036194 -0.006223369938801468" rpy="1.925929944387236e-34 -0.0 1.7685312508121313e-34" />
+            <mass value="0.26972649711011765" />
+            <inertia ixx="0.00021688347905327043" iyy="0.00010720269763558887" izz="0.00027170550440489005" ixy="5.648564252980216e-05" iyz="1.1150422477027022e-05" ixz="-1.1873395441744365e-05" />
+        </inertial>
+        <visual name="zeta-5_visual">
+            <origin xyz="-0.02950404969473901 0.05187195584647697 -0.01702608210027087" rpy="1.5910869832727605 0.003625873589237063 -2.181584558973311" />
+            <geometry>
+                <mesh filename="meshes/zeta-5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="zeta-5_collision">
+            <origin xyz="-0.02950404969473901 0.05187195584647697 -0.01702608210027087" rpy="1.5910869832727605 0.003625873589237063 -2.181584558973311" />
+            <geometry>
+                <mesh filename="meshes/zeta-5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="zeta-7">
+        <inertial>
+            <origin xyz="-0.017359193247776225 -0.009333852801388005 -0.018087316312968796" rpy="0.0 2.5029724166215294e-51 0.0" />
+            <mass value="0.24706045427039564" />
+            <inertia ixx="4.677306256406499e-05" iyy="4.31472827047419e-05" izz="5.6331660097511116e-05" ixy="8.439884157523643e-08" iyz="-3.431995974911782e-08" ixz="-1.2576446291455434e-05" />
+        </inertial>
+        <visual name="zeta-7_visual">
+            <origin xyz="-0.02555323688028082 -0.0006834053271747819 -0.02370263981868419" rpy="1.581324157245206 0.6037500910929419 -3.1169137659695174" />
+            <geometry>
+                <mesh filename="meshes/zeta-7.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="zeta-7_collision">
+            <origin xyz="-0.02555323688028082 -0.0006834053271747819 -0.02370263981868419" rpy="1.581324157245206 0.6037500910929419 -3.1169137659695174" />
+            <geometry>
+                <mesh filename="meshes/zeta-7.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="zeta-9">
+        <inertial>
+            <origin xyz="-0.017807360432411344 -0.016875945813934194 -0.012214463672612511" rpy="0.0 3.254623409607048e-22 0.0" />
+            <mass value="0.5869657644727673" />
+            <inertia ixx="0.0001687642095579464" iyy="0.00021390833554492253" izz="0.00016245101536928048" ixy="7.648658496676555e-07" iyz="2.956013695042688e-07" ixz="8.299287943839694e-06" />
+        </inertial>
+        <visual name="zeta-9_visual">
+            <origin xyz="-0.2692699709612009 -0.12529527269300814 -0.1971753111369926" rpy="-1.5554557132981217 0.9597815215827515 -0.006072631530821906" />
+            <geometry>
+                <mesh filename="meshes/zeta-9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="zeta-9_collision">
+            <origin xyz="-0.2692699709612009 -0.12529527269300814 -0.1971753111369926" rpy="-1.5554557132981217 0.9597815215827515 -0.006072631530821906" />
+            <geometry>
+                <mesh filename="meshes/zeta-9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="zeta-3">
+        <inertial>
+            <origin xyz="-0.026633696817469996 0.0524854017058783 -0.005022593221730958" rpy="0.0 -0.0 5.345529420184391e-51" />
+            <mass value="0.7316976757490832" />
+            <inertia ixx="0.00049860829236692" iyy="0.0006462595569293184" izz="0.000950505088183951" ixy="0.00026347060145426315" iyz="0.00010449109334004228" ixz="-0.0001440407928559595" />
+        </inertial>
+        <visual name="zeta-3_visual">
+            <origin xyz="-0.10639473618010328 -0.07892998121090329 -0.17880255875154644" rpy="1.5910612310774201 0.003767159728475898 -2.188551158111567" />
+            <geometry>
+                <mesh filename="meshes/zeta-3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="zeta-3_collision">
+            <origin xyz="-0.10639473618010328 -0.07892998121090329 -0.17880255875154644" rpy="1.5910612310774201 0.003767159728475898 -2.188551158111567" />
+            <geometry>
+                <mesh filename="meshes/zeta-3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="zeta-2">
+        <inertial>
+            <origin xyz="-0.005470758279813665 0.02129029839642314 0.015244916660610315" rpy="-4.565109042615805e-52 -6.162975822039155e-33 0.0" />
+            <mass value="0.24706045427039564" />
+            <inertia ixx="6.499518583641398e-05" iyy="4.16624472629329e-05" izz="3.959437226661035e-05" ixy="2.4530605594041955e-07" iyz="-2.2972923615777194e-06" ixz="4.952054511245294e-07" />
+        </inertial>
+        <visual name="zeta-2_visual">
+            <origin xyz="-0.0056997716113449575 0.0195434785032424 0.028298675651189313" rpy="-0.03292276672054058 -0.966604840631827 1.6065617657562106" />
+            <geometry>
+                <mesh filename="meshes/zeta-2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="zeta-2_collision">
+            <origin xyz="-0.0056997716113449575 0.0195434785032424 0.028298675651189313" rpy="-0.03292276672054058 -0.966604840631827 1.6065617657562106" />
+            <geometry>
+                <mesh filename="meshes/zeta-2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="zeta-1">
+        <inertial>
+            <origin xyz="0.010064861685115396 -0.04104509515001681 -0.0004674764689914923" rpy="0.0 -0.0 0.0" />
+            <mass value="0.6417994241031146" />
+            <inertia ixx="0.0002909442893782781" iyy="0.0003016428215926697" izz="0.0004816186045448328" ixy="1.4428419160342814e-05" iyz="5.550369015780741e-08" ixz="9.197081799385977e-07" />
+        </inertial>
+        <visual name="zeta-1_visual">
+            <origin xyz="0.06795327931447076 -0.08065955199612561 -0.01812233184453106" rpy="1.5911127270751186 0.0034839887282416613 0.9669746900147049" />
+            <geometry>
+                <mesh filename="meshes/zeta-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="zeta-1_collision">
+            <origin xyz="0.06795327931447076 -0.08065955199612561 -0.01812233184453106" rpy="1.5911127270751186 0.0034839887282416613 0.9669746900147049" />
+            <geometry>
+                <mesh filename="meshes/zeta-1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="zeta">
+        <inertial>
+            <origin xyz="-0.005901744705376544 0.00784377957705388 0.01603516230312131" rpy="-8.425943506694157e-35 -0.0 0.0" />
+            <mass value="0.07337209952235323" />
+            <inertia ixx="2.8477413606294036e-05" iyy="2.555276307143403e-05" izz="1.5493493338125657e-05" ixy="-6.83192282077001e-07" iyz="-1.3169917112653555e-05" ixz="-9.68584526488472e-07" />
+        </inertial>
+        <visual name="zeta_visual">
+            <origin xyz="-0.02294913570660576 0.01133845783677316 -0.029013632081281104" rpy="-3.1187644075612178 0.6107306163858658 1.575220975415573" />
+            <geometry>
+                <mesh filename="meshes/zeta.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="zeta_collision">
+            <origin xyz="-0.02294913570660576 0.01133845783677316 -0.029013632081281104" rpy="-3.1187644075612178 0.6107306163858658 1.575220975415573" />
+            <geometry>
+                <mesh filename="meshes/zeta.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="Femur-base_Rigid-45" type="fixed">
+        <origin xyz="0.030059899999999935 0.00667751999999993 0.018300339999999977" rpy="-5.055092629213665e-17 -1.5707963267948966 0" />
+        <parent link="Femur-base" />
+        <child link="Femur-servo" />
+    </joint>
+    <joint name="Tibia-servo_Revolute-49" type="continuous">
+        <origin xyz="-0.004564780000000042 -0.007818110000000046 -0.019837850000000046" rpy="3.469446951953614e-18 1.5707963267948966 0" />
+        <parent link="Tibia-servo" />
+        <child link="Tibia" />
+        <axis xyz="0.4290090000000001 -0.9031640000000002 0.01569300000000002" />
+    </joint>
+    <joint name="Coxa-connector_Rigid-41" type="fixed">
+        <origin xyz="-0.03984741999999994 -0.019886689999999946 -0.03520569000000002" rpy="2.6020852139652106e-18 3.469446951953614e-18 1.109274347724232e-16" />
+        <parent link="Coxa-connector" />
+        <child link="Coxa-main-red" />
+    </joint>
+    <joint name="Coxa-main-red_Rigid-42" type="fixed">
+        <origin xyz="-0.005513889999999968 -0.007149619999999999 0.029920199999999966" rpy="1.5707963267948966 2.4665599424045222e-18 -1.4907779871675682e-18" />
+        <parent link="Coxa-main-red" />
+        <child link="Coxa-servo" />
+    </joint>
+    <joint name="Coxa-servo_Rigid-43" type="fixed">
+        <origin xyz="-4.471000000002334e-05 0.0023994900000000284 -2.0459999999999923e-05" rpy="1.5707963267948966 5.402037324409027e-17 2.4665599424045226e-18" />
+        <parent link="Coxa-servo" />
+        <child link="Coxa-mid-black-piece" />
+    </joint>
+    <joint name="Coxa-servo_Revolute-44" type="continuous">
+        <origin xyz="-0.03351853999999999 0.014967330000000062 0.010391660000000016" rpy="-1.5707963267948966 5.402037324409027e-17 2.4665599424045226e-18" />
+        <parent link="Coxa-servo" />
+        <child link="Femur-base" />
+        <axis xyz="-0.018628 0.008524 0.9997899999999998" />
+    </joint>
+    <joint name="Femur-servo_Revolute-46" type="continuous">
+        <origin xyz="-0.0052047800000000425 -0.029019499999999993 0.024213200000000015" rpy="1.734723475976807e-18 1.5707963267948966 0" />
+        <parent link="Femur-servo" />
+        <child link="Femur-leg" />
+        <axis xyz="0.435291 -0.900151 0.015784999999999987" />
+    </joint>
+    <joint name="Femur-leg_Rigid-47" type="fixed">
+        <origin xyz="-0.08355705000000001 -0.01953187 0.00289705000000005" rpy="1.734723475976807e-18 -1.5707963267948966 0" />
+        <parent link="Femur-leg" />
+        <child link="Tibia-servo" />
+    </joint>
+    <joint name="Femur-leg_Rigid-48" type="fixed">
+        <origin xyz="-0.05275278999999998 0.03209240999999999 0.005223640000000032" rpy="-3.141592653589793 -1.5707963267948966 0" />
+        <parent link="Femur-leg" />
+        <child link="Femur-joiner" />
+    </joint>
+    <joint name="m_Rigid-53" type="fixed">
+        <origin xyz="-0.07752456211518634 -0.13434783570140135 0.6929999835659651" rpy="0.00856364930215074 0.01854866767773693 0.6039373031891891" />
+        <parent link="m" />
+        <child link="Coxa-connector" />
+    </joint>
+    <joint name="m_Rigid-54" type="fixed">
+        <origin xyz="0.10036082673178343 -0.1731120532324195 0.6929918175493637" rpy="-1.5591329646502463 -0.01677377418607723 2.7053396473499642" />
+        <parent link="m" />
+        <child link="Coxa-connector-1" />
+    </joint>
+    <joint name="Coxa-connector-1_Rigid-55" type="fixed">
+        <origin xyz="-0.0164699901078626 0.03407872999901947 -0.02345250311879598" rpy="-1.0471963917975737 -2.8653452147178306e-07 1.5707957084536843" />
+        <parent link="Coxa-connector-1" />
+        <child link="Coxa-main-red-1" />
+    </joint>
+    <joint name="Coxa-main-red-1_Rigid-56" type="fixed">
+        <origin xyz="-0.029554018468627277 -0.024583275218631347 0.005524562788670409" rpy="-3.9266186584370867e-07 -0.007183329981375178 1.5707968869297075" />
+        <parent link="Coxa-main-red-1" />
+        <child link="Coxa-servo-1" />
+    </joint>
+    <joint name="Coxa-servo-1_Rigid-57" type="fixed">
+        <origin xyz="-4.45399999999907e-05 0.002399500000000003 -2.0110000000030936e-05" rpy="1.5707963267948966 9.0801931945661e-18 1.79435459546351e-17" />
+        <parent link="Coxa-servo-1" />
+        <child link="Coxa-mid-black-piece-1" />
+    </joint>
+    <joint name="Coxa-servo-1_Revolute-58" type="continuous">
+        <origin xyz="-0.007794489999999996 0.01564268999999996 0.03391241000000001" rpy="-1.5707963267948966 9.0801931945661e-18 1.79435459546351e-17" />
+        <parent link="Coxa-servo-1" />
+        <child link="Femur-base-1" />
+        <axis xyz="-0.018562 0.008377999999999995 0.9997929999999999" />
+    </joint>
+    <joint name="Femur-base-1_Rigid-59" type="fixed">
+        <origin xyz="0.009218740000000008 0.029734440000000008 0.01771913000000005" rpy="-9.0801931945661e-18 -1.5707963267948966 0" />
+        <parent link="Femur-base-1" />
+        <child link="Femur-servo-1" />
+    </joint>
+    <joint name="Femur-servo-1_Revolute-60" type="continuous">
+        <origin xyz="-0.004461010000000059 -0.03557918999999998 -0.013027680000000003" rpy="3.469446951953614e-18 1.5707963267948966 0" />
+        <parent link="Femur-servo-1" />
+        <child link="Femur-leg-1" />
+        <axis xyz="0.997154 -0.072928 0.019123999999999988" />
+    </joint>
+    <joint name="Femur-leg-1_Rigid-61" type="fixed">
+        <origin xyz="-0.05418475000000001 -0.029518529999999998 0.005721510000000052" rpy="-3.141592653589793 -1.5707963267948966 0" />
+        <parent link="Femur-leg-1" />
+        <child link="Femur-joiner-1" />
+    </joint>
+    <joint name="Femur-leg-1_Rigid-62" type="fixed">
+        <origin xyz="-0.024885040000000008 -0.08204899000000002 0.0045129299999999975" rpy="2.6020852139652106e-18 -1.5707963267948966 0" />
+        <parent link="Femur-leg-1" />
+        <child link="Tibia-servo-1" />
+    </joint>
+    <joint name="Tibia-servo-1_Revolute-63" type="continuous">
+        <origin xyz="-0.0048013699999999914 0.013173199999999987 -0.01670070000000001" rpy="8.673617379884037e-19 1.5707963267948966 0" />
+        <parent link="Tibia-servo-1" />
+        <child link="Tibia-1" />
+        <axis xyz="0.9966200000000002 -0.079875 0.019172000000000015" />
+    </joint>
+    <joint name="m_Rigid-74" type="fixed">
+        <origin xyz="0.20009984922779464 0.0003590006407386426 0.6929918195184656" rpy="-1.5794930271124608 -0.018486664780547644 -2.5304698966393877" />
+        <parent link="m" />
+        <child link="gamma-8" />
+    </joint>
+    <joint name="m_Rigid-75" type="fixed">
+        <origin xyz="0.19989030960816692 0.02835789190433296 0.6583704581561151" rpy="1.5620989861579562 -0.018486660181011746 -2.530469896766094" />
+        <parent link="m" />
+        <child link="gamma-9" />
+    </joint>
+    <joint name="gamma-9_Rigid-76" type="fixed">
+        <origin xyz="0.007009770454353248 0.029961275210135627 -0.023695631165467718" rpy="3.1415920130387054 0.007184489293742438 3.141592653589793" />
+        <parent link="gamma-9" />
+        <child link="gamma-1" />
+    </joint>
+    <joint name="gamma-1_Rigid-77" type="fixed">
+        <origin xyz="1.5999999999571913e-07 0.002399999999999949 -5.199999999661031e-07" rpy="1.5707963267948966 -4.6944030046517544e-17 -5.15696323037202e-18" />
+        <parent link="gamma-1" />
+        <child link="gamma-5" />
+    </joint>
+    <joint name="gamma-1_Revolute-78" type="continuous">
+        <origin xyz="0.025731089999999998 0.01550331 0.023517190000000028" rpy="-1.5707963267948966 -4.6944030046517544e-17 -5.15696323037202e-18" />
+        <parent link="gamma-1" />
+        <child link="gamma-3" />
+        <axis xyz="6.799999999999999e-05 0.000215 1.0" />
+    </joint>
+    <joint name="gamma-3_Rigid-79" type="fixed">
+        <origin xyz="-0.02084728000000001 0.023065110000000003 0.017789919999999952" rpy="4.6916924992205406e-17 -1.5707963267948966 0" />
+        <parent link="gamma-3" />
+        <child link="gamma" />
+    </joint>
+    <joint name="gamma_Revolute-80" type="continuous">
+        <origin xyz="-0.005001109999999968 -0.006563420000000022 -0.037247960000000004" rpy="-4.0657581468206416e-20 1.5707963267948966 0" />
+        <parent link="gamma" />
+        <child link="gamma-2" />
+        <axis xyz="0.561866 0.827228 -0.00021599999999999544" />
+    </joint>
+    <joint name="gamma-2_Rigid-81" type="fixed">
+        <origin xyz="-0.0014252999999999894 -0.06161076999999999 0.006492110000000011" rpy="3.141592653589793 -1.5707963267948966 0" />
+        <parent link="gamma-2" />
+        <child link="gamma-7" />
+    </joint>
+    <joint name="gamma-2_Rigid-82" type="fixed">
+        <origin xyz="0.05868902 -0.06252049 0.004295919999999996" rpy="-1.3552527156068805e-20 -1.5707963267948966 0" />
+        <parent link="gamma-2" />
+        <child link="gamma-4" />
+    </joint>
+    <joint name="gamma-4_Rigid-83" type="fixed">
+        <origin xyz="-0.005004289999999969 0.020990409999999998 0.0031400300000000137" rpy="-1.4172174839288521e-36 1.5707963267948966 0" />
+        <parent link="gamma-4" />
+        <child link="gamma-6" />
+    </joint>
+    <joint name="m_Rigid-84" type="fixed">
+        <origin xyz="0.0997390272640773 0.17347105007263694 0.6929918153909916" rpy="-1.5911543247173507 -0.0017126250142057032 -1.4833353013180286" />
+        <parent link="m" />
+        <child link="delta-5" />
+    </joint>
+    <joint name="delta-5_Rigid-85" type="fixed">
+        <origin xyz="-0.01595344663775208 0.03505617001073539 -0.02234262017523033" rpy="1.047198710595553 6.787612267859311e-07 1.5707963878101137" />
+        <parent link="delta-5" />
+        <child link="delta-6" />
+    </joint>
+    <joint name="delta-6_Rigid-86" type="fixed">
+        <origin xyz="-0.030418576111198876 0.01646699732336705 0.01765916064289371" rpy="-3.9266186584871316e-07 -0.0071833299813752706 1.5707968869297075" />
+        <parent link="delta-6" />
+        <child link="delta-1" />
+    </joint>
+    <joint name="delta-1_Rigid-87" type="fixed">
+        <origin xyz="-4.411999999999416e-05 0.002399500000000003 -2.0740000000074588e-05" rpy="1.5707963267948966 6.906367838732663e-17 -7.673440875766158e-17" />
+        <parent link="delta-1" />
+        <child link="delta-4" />
+    </joint>
+    <joint name="delta-1_Revolute-88" type="continuous">
+        <origin xyz="0.03294506000000002 0.016016779999999998 -0.010657640000000015" rpy="-1.5707963267948966 6.906367838732663e-17 -7.673440875766158e-17" />
+        <parent link="delta-1" />
+        <child link="delta-3" />
+        <axis xyz="-0.018381 0.008642 0.999794" />
+    </joint>
+    <joint name="delta-3_Rigid-89" type="fixed">
+        <origin xyz="-0.03071858 -0.006372020000000021 0.01728743999999999" rpy="-6.848283674934878e-17 -1.5707963267948966 0" />
+        <parent link="delta-3" />
+        <child link="delta" />
+    </joint>
+    <joint name="delta_Revolute-90" type="continuous">
+        <origin xyz="-0.004802540000000022 0.028933590000000037 -0.024398419999999997" rpy="-6.938893903907228e-18 1.5707963267948966 0" />
+        <parent link="delta" />
+        <child link="delta-2" />
+        <axis xyz="-0.435291 0.900151 -0.01578300000000002" />
+    </joint>
+    <joint name="delta-2_Rigid-91" type="fixed">
+        <origin xyz="0.05251317999999999 -0.03198127999999997 0.007722010000000026" rpy="3.141592653589793 -1.5707963267948966 0" />
+        <parent link="delta-2" />
+        <child link="delta-8" />
+    </joint>
+    <joint name="delta-2_Rigid-92" type="fixed">
+        <origin xyz="0.08339883 0.019605260000000017 0.005651200000000003" rpy="-5.2041704279304205e-18 -1.5707963267948966 0" />
+        <parent link="delta-2" />
+        <child link="delta-9" />
+    </joint>
+    <joint name="delta-9_Revolute-93" type="continuous">
+        <origin xyz="-0.005429180000000073 0.007732309999999956 0.019652870000000017" rpy="1.7347234759768069e-18 1.5707963267948966 0" />
+        <parent link="delta-9" />
+        <child link="delta-7" />
+        <axis xyz="-0.429009 0.903164 -0.01569399999999998" />
+    </joint>
+    <joint name="m_Rigid-94" type="fixed">
+        <origin xyz="-0.10036082267172049 0.17311205389787673 0.6929918193779502" rpy="1.582459689365081 -0.016773773460916994 2.705339647358423" />
+        <parent link="m" />
+        <child link="epsilon-5" />
+    </joint>
+    <joint name="epsilon-8_Rigid-96" type="fixed">
+        <origin xyz="-0.023773742012196453 -0.005900002785541716 0.014167518079424752" rpy="1.5707954243396325 -5.638113398945973e-07 3.141592653589793" />
+        <parent link="epsilon-8" />
+        <child link="epsilon-4" />
+    </joint>
+    <joint name="epsilon-4_Rigid-97" type="fixed">
+        <origin xyz="-4.4480000000000076e-05 0.0023994899999999577 -2.0990000000011832e-05" rpy="1.5707963267948923 -1.5178830414796296e-18 1.7672495411513728e-17" />
+        <parent link="epsilon-4" />
+        <child link="epsilon-1" />
+    </joint>
+    <joint name="epsilon-4_Revolute-98" type="continuous">
+        <origin xyz="0.007464049999999993 0.015343109999999811 -0.03412297000000009" rpy="-1.570796326794901 -1.5178830414796296e-18 1.7672495411513728e-17" />
+        <parent link="epsilon-4" />
+        <child link="epsilon-2" />
+        <axis xyz="-0.018533000000000004 0.008746000000000002 0.99979" />
+    </joint>
+    <joint name="epsilon-2_Rigid-99" type="fixed">
+        <origin xyz="-0.010091230000000024 -0.02936030999999986 0.01786698000000001" rpy="-1.3707222724960557e-18 -1.5707963267948966 0" />
+        <parent link="epsilon-2" />
+        <child link="epsilon-7" />
+    </joint>
+    <joint name="epsilon-7_Revolute-100" type="continuous">
+        <origin xyz="-0.005545669999999987 0.035585510000000084 0.012586379999999994" rpy="-6.7698099819804826e-37 1.5707963267948966 0" />
+        <parent link="epsilon-7" />
+        <child link="epsilon-3" />
+        <axis xyz="-0.996603 0.08008999999999998 -0.019175000000000008" />
+    </joint>
+    <joint name="epsilon-3_Rigid-101" type="fixed">
+        <origin xyz="0.05415559000000002 0.029240229999999912 0.007228239999999957" rpy="3.141592653589793 -1.5707963267948966 0" />
+        <parent link="epsilon-3" />
+        <child link="epsilon-9" />
+    </joint>
+    <joint name="epsilon-3_Rigid-102" type="fixed">
+        <origin xyz="0.02531550000000001 0.08194188999999995 0.004039809999999946" rpy="-8.673617379884035e-19 -1.5707963267948966 0" />
+        <parent link="epsilon-3" />
+        <child link="epsilon" />
+    </joint>
+    <joint name="epsilon_Revolute-103" type="continuous">
+        <origin xyz="-0.00519401000000002 -0.01313913999999997 0.016609799999999987" rpy="1.734723475976807e-18 1.5707963267948966 0" />
+        <parent link="epsilon" />
+        <child link="epsilon-6" />
+        <axis xyz="-0.99602 0.08703300000000001 -0.019224999999999978" />
+    </joint>
+    <joint name="m_Rigid-104" type="fixed">
+        <origin xyz="-0.2000998451677316 -0.00035899997528147763 0.6929918174088485" rpy="1.562099626903008 -0.018486664783605847 -2.5304698966393615" />
+        <parent link="m" />
+        <child link="zeta-9" />
+    </joint>
+    <joint name="zeta-9_Rigid-105" type="fixed">
+        <origin xyz="0.015575537720806559 -0.01740050000496197 -0.023200977452166854" rpy="-1.570797233513775 -0.007184489379910027 5.638258913282666e-07" />
+        <parent link="zeta-9" />
+        <child link="zeta-1" />
+    </joint>
+    <joint name="epsilon-5_Rigid-106" type="fixed">
+        <origin xyz="0.015601558096812908 -0.017842489999205072 -0.022845075796878795" rpy="-1.570796269124644 1.0400130618164167 1.1137916317803508e-06" />
+        <parent link="epsilon-5" />
+        <child link="epsilon-8" />
+    </joint>
+    <joint name="zeta-1_Rigid-107" type="fixed">
+        <origin xyz="-0.006755712276737285 -0.02382091236212034 0.013698312311647101" rpy="1.570795424339628 -5.638113398845007e-07 3.141592653589793" />
+        <parent link="zeta-1" />
+        <child link="zeta-7" />
+    </joint>
+    <joint name="zeta-7_Rigid-108" type="fixed">
+        <origin xyz="-4.488000000002046e-05 0.0023994900000000284 -2.0799999999923104e-05" rpy="1.5707963267948966 4.048139861517752e-17 3.080489422574439e-17" />
+        <parent link="zeta-7" />
+        <child link="zeta-8" />
+    </joint>
+    <joint name="zeta-7_Revolute-109" type="continuous">
+        <origin xyz="-0.025843090000000048 0.014813299999999998 -0.02383696999999998" rpy="-1.5707963267948966 4.048139861517752e-17 3.080489422574439e-17" />
+        <parent link="zeta-7" />
+        <child link="zeta-6" />
+        <axis xyz="-0.018700000000000005 0.008665999999999997 0.999788" />
+    </joint>
+    <joint name="zeta-6_Rigid-110" type="fixed">
+        <origin xyz="0.02034327000000005 -0.023054400000000044 0.018377589999999985" rpy="-4.163528045317648e-17 -1.5707963267948966 0" />
+        <parent link="zeta-6" />
+        <child link="zeta-2" />
+    </joint>
+    <joint name="zeta-2_Rigid-111" type="fixed">
+        <origin xyz="-0.005753780000000006 0.0067843899999999735 0.037099410000000006" rpy="-8.673617379884037e-19 1.5707963267948966 0" />
+        <parent link="zeta-2" />
+        <child link="zeta-5" />
+    </joint>
+    <joint name="zeta-5_Rigid-112" type="fixed">
+        <origin xyz="0.0017538799999999811 0.061654260000000106 0.00597851999999996" rpy="-3.141592653589793 -1.5707963267948966 0" />
+        <parent link="zeta-5" />
+        <child link="zeta" />
+    </joint>
+    <joint name="zeta-5_Rigid-113" type="fixed">
+        <origin xyz="-0.05830085000000004 0.06297341000000004 0.002651049999999984" rpy="2.2447961289015045e-18 -1.5707963267948966 0" />
+        <parent link="zeta-5" />
+        <child link="zeta-4" />
+    </joint>
+    <joint name="zeta-4_Revolute-114" type="continuous">
+        <origin xyz="-0.004760940000000034 -0.02105588999999995 -0.0030793900000000464" rpy="-1.3010426069826053e-18 1.5707963267948966 0" />
+        <parent link="zeta-4" />
+        <child link="zeta-3" />
+        <axis xyz="-0.57351 -0.819191 -0.0036260000000000077" />
+    </joint>
+</robot>
