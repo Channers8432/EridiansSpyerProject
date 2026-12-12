@@ -1,0 +1,3 @@
+[submodule "monkey"]
+	path = monkey
+	url = ./monkey
